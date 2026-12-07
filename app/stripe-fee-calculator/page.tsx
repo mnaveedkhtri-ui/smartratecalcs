@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Stripe Fee Calculator 2026 | Card Processing & Net Payout',
+  title: 'Stripe Fee Calculator 2026 (Card Fees & Net Payout)',
   description:
     'Free 2026 Stripe fee calculator. Calculate exact card processing fees (2.9% + $0.30), international surcharges (+1.5%), and reverse invoice charges.',
   alternates: {
@@ -91,6 +91,7 @@ export default function StripeCalculatorPage() {
     name: 'SmartRateCalcs Stripe Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

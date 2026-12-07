@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Cash App Fee Calculator (2026) | Instant Deposit, Business & Send Fees',
+  title: 'Cash App Fee Calculator 2026 (Instant & Business)',
   description:
     'Free 2026 Cash App fee calculator. Calculate exact deductions for 1.75% instant transfers, 2.75% Cash for Business receipts, 3% credit card funding, and net take-home bank deposits.',
   alternates: {
@@ -116,6 +116,7 @@ export default function CashAppCalculatorPage() {
     name: 'Cash App Fee & Payout Calculator (2026)',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

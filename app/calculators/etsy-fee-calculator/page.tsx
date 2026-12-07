@@ -5,7 +5,7 @@ import EtsyCalculatorWidget from '@/components/EtsyCalculatorWidget';
 import { SiteLegalFooter } from '@/components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Etsy Fee & Profit Calculator (2026) - Real Take-Home & Break-Even Tool',
+  title: 'Etsy Fee & Profit Calculator (2026 Real Take-Home)',
   description: 'Free Etsy fee and profit calculator for 2026. Calculate exact deductions for the 6.5% transaction fee, $0.20 listing fee, 3% + $0.25 payment processing, and 12% to 15% Offsite Ads.',
   keywords: [
     'etsy fee calculator',
@@ -36,6 +36,7 @@ export default function EtsyFeeCalculatorPage() {
     name: 'Etsy Fee and Profit Calculator (2026)',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: 'https://www.smartratecalcs.com/calculators/etsy-fee-calculator',
     offers: {
       '@type': 'Offer',

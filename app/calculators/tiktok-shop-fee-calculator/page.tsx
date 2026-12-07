@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'TikTok Shop Fee Calculator 2026 [Official 6% Rate & Seller Profit Math]',
+  title: 'TikTok Shop Fee Calculator 2026 (6% Fee & Profit)',
   description:
     'Free 2026 TikTok Shop fee calculator. Calculate exact seller payouts under the official 6% US referral rate, creator affiliate commissions, FBT fulfillment, and net profit margins.',
   alternates: {
@@ -150,6 +150,7 @@ export default function TikTokShopCalculatorPage() {
     name: 'TikTok Shop Fee & Net Profit Calculator [2026 Official Engine]',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All, Web, iOS, Android',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

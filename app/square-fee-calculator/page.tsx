@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Square Fee Calculator (2026) | In-Person POS & Online Merchant Rates',
+  title: 'Square Fee Calculator 2026 (POS, Online & Invoice)',
   description:
     'Free 2026 Square fee calculator. Calculate exact deductions for Square in-person (2.6% + $0.10), online sales (2.9% + $0.30), invoices, and virtual terminal payments.',
   alternates: {
@@ -83,6 +83,7 @@ export default function SquareCalculatorPage() {
     name: 'SmartRateCalcs Square Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

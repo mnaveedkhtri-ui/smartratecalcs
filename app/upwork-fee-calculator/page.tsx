@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Upwork Fee Calculator (2026) | Instant 10% Service Fee & Reverse Bid Tool',
+  title: 'Upwork Fee Calculator 2026 (10% Fee & Reverse Bid)',
   description:
     'Free 2026 Upwork fee calculator. Calculate exact deductions on Upwork flat 10% freelancer service fees, Direct Contracts (3.4%), local bank withdrawal spreads, and reverse bid proposals.',
   alternates: {
@@ -91,6 +91,7 @@ export default function UpworkCalculatorPage() {
     name: 'SmartRateCalcs Upwork Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

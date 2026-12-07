@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Reverb Fee Calculator [2026 Official] 5% Selling + 3.19% Payout Math',
+  title: 'Reverb Fee Calculator 2026 (5% Fee & Payout Math)',
   description:
     'Free 2026 Reverb fee calculator. Calculate exact net profit after the 5% selling fee ($500 cap), 3.19% vs 2.99% Preferred Seller processing on tax & shipping, Reverb Bump ads, and reverse pricing.',
   alternates: {
@@ -101,6 +101,7 @@ export default function ReverbCalculatorPage() {
     name: 'SmartRateCalcs Reverb Fee & Profit Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web Browser',
+    dateModified: '2026-12-07',
     url: pageUrl,
     about: [
       { '@type': 'Thing', sameAs: 'https://www.wikidata.org/wiki/Q28402387' },

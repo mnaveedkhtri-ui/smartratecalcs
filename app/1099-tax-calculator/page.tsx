@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: '1099 Tax Calculator [2026 IRS Rules] Free Self-Employment & Take-Home Math',
+  title: '1099 Tax Calculator (2026 IRS Self-Employment Rules)',
   description:
     'Free 2026 IRS 1099 tax calculator. Calculate exact 15.3% self-employment tax, federal income tax brackets, Form 1040-ES quarterly vouchers, and net contractor pay.',
   alternates: {
@@ -83,6 +83,7 @@ export default function Tax1099Page() {
     name: 'SmartRateCalcs 1099 Tax Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

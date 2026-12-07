@@ -28,6 +28,10 @@ export async function GET(request: Request) {
     `${baseUrl}/calculators/reverb-fee-calculator`,
     `${baseUrl}/calculators/mercari-fee-calculator`,
     `${baseUrl}/calculators/venmo-business-fee-calculator`,
+    `${baseUrl}/calculators/airtasker-fee-calculator`,
+    `${baseUrl}/calculators/abn-gst-super-calculator`,
+    `${baseUrl}/calculators/vinted-uk-fee-calculator`,
+    `${baseUrl}/calculators/ir35-umbrella-calculator`,
     `${baseUrl}/calculators/amazon-fba-fee-calculator`,
     `${baseUrl}/calculators/ebay-fee-calculator`,
     `${baseUrl}/calculators/etsy-fee-calculator`,
@@ -67,6 +71,14 @@ export async function GET(request: Request) {
     'upwork-service-fee-payout-calculator',
     'wise-to-bdo-bank-php-calculator',
     'payoneer-to-gcash-philippines-calculator',
+    'wise-to-nayapay-pkr-calculator',
+    'swift-wire-to-meezan-bank-fee-calculator',
+    'payoneer-to-hbl-pakistan-fee-calculator',
+    'payoneer-to-ubl-pakistan-fee-calculator',
+    'payoneer-to-bank-alfalah-fee-calculator',
+    'payoneer-to-easypaisa-fee-calculator',
+    'fiverr-to-payoneer-to-jazzcash-calculator',
+    'wise-to-hdfc-bank-fee-calculator',
   ]);
   const calcUrls = PROGRAMMATIC_CALCULATORS.filter((c) => !excludedDuplicates.has(c.slug)).map(
     (c) => `${baseUrl}/calculators/${c.slug}`

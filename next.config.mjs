@@ -49,6 +49,16 @@ const nextConfig = {
       { source: '/calculators/wise-to-bdo-bank-php-calculator', destination: '/calculators/wise-to-bdo-philippines-calculator', permanent: true },
       { source: '/calculators/payoneer-to-gcash-philippines-calculator', destination: '/calculators/payoneer-to-gcash-fee-calculator', permanent: true },
 
+      // 3b. Consolidate redundant micro-bank clones into strong canonical remittance hubs (Dec 7 cleanup)
+      { source: '/calculators/wise-to-nayapay-pkr-calculator', destination: '/calculators/wise-to-pkr-fee-calculator', permanent: true },
+      { source: '/calculators/swift-wire-to-meezan-bank-fee-calculator', destination: '/calculators/wise-to-meezan-bank-fee-calculator', permanent: true },
+      { source: '/calculators/payoneer-to-hbl-pakistan-fee-calculator', destination: '/payoneer-fee-calculator', permanent: true },
+      { source: '/calculators/payoneer-to-ubl-pakistan-fee-calculator', destination: '/payoneer-fee-calculator', permanent: true },
+      { source: '/calculators/payoneer-to-bank-alfalah-fee-calculator', destination: '/payoneer-fee-calculator', permanent: true },
+      { source: '/calculators/payoneer-to-easypaisa-fee-calculator', destination: '/calculators/payoneer-to-jazzcash-fee-calculator', permanent: true },
+      { source: '/calculators/fiverr-to-payoneer-to-jazzcash-calculator', destination: '/calculators/payoneer-to-jazzcash-fee-calculator', permanent: true },
+      { source: '/calculators/wise-to-hdfc-bank-fee-calculator', destination: '/calculators/wise-to-inr-fee-calculator', permanent: true },
+
       // 4. Existing permanent redirects
       { source: '/tiktok-shop-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },
       { source: '/calculators/tiktok-shop-seller-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },

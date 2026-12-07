@@ -275,6 +275,14 @@ export async function GET() {
     'upwork-service-fee-payout-calculator',
     'wise-to-bdo-bank-php-calculator',
     'payoneer-to-gcash-philippines-calculator',
+    'wise-to-nayapay-pkr-calculator',
+    'swift-wire-to-meezan-bank-fee-calculator',
+    'payoneer-to-hbl-pakistan-fee-calculator',
+    'payoneer-to-ubl-pakistan-fee-calculator',
+    'payoneer-to-bank-alfalah-fee-calculator',
+    'payoneer-to-easypaisa-fee-calculator',
+    'fiverr-to-payoneer-to-jazzcash-calculator',
+    'wise-to-hdfc-bank-fee-calculator',
   ]);
 
   const programmaticXml = PROGRAMMATIC_CALCULATORS

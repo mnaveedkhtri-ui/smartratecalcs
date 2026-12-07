@@ -27,6 +27,14 @@ const EXCLUDED_SLUGS = new Set([
   'upwork-service-fee-payout-calculator',
   'wise-to-bdo-bank-php-calculator',
   'payoneer-to-gcash-philippines-calculator',
+  'wise-to-nayapay-pkr-calculator',
+  'swift-wire-to-meezan-bank-fee-calculator',
+  'payoneer-to-hbl-pakistan-fee-calculator',
+  'payoneer-to-ubl-pakistan-fee-calculator',
+  'payoneer-to-bank-alfalah-fee-calculator',
+  'payoneer-to-easypaisa-fee-calculator',
+  'fiverr-to-payoneer-to-jazzcash-calculator',
+  'wise-to-hdfc-bank-fee-calculator',
 ]);
 
 export async function generateStaticParams() {
@@ -227,7 +235,7 @@ export default function CalculatorPage({ params }: Props) {
       jobTitle: 'Lead Software & Financial Systems Engineer',
       url: 'https://www.smartratecalcs.com/about',
     },
-    dateModified: '2026-11-02',
+    dateModified: '2026-12-07',
   };
 
   // 4. SoftwareApplication Schema for Rich Snippets
@@ -237,6 +245,7 @@ export default function CalculatorPage({ params }: Props) {
     name: calc.title,
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: currentUrl,
     offers: {
       '@type': 'Offer',
@@ -250,10 +259,11 @@ export default function CalculatorPage({ params }: Props) {
     },
   };
 
-  // Related calculators (prefer same category or target currency, exclude current)
+  // Related calculators (prefer same category or target currency, exclude current & consolidated clones)
   const relatedCalculators = PROGRAMMATIC_CALCULATORS.filter(
     (c) =>
       c.slug !== calc.slug &&
+      !EXCLUDED_SLUGS.has(c.slug) &&
       (c.targetCurrency === calc.targetCurrency || c.category === calc.category)
   ).slice(0, 6);
 
@@ -663,14 +673,12 @@ export default function CalculatorPage({ params }: Props) {
               Full-Stack &amp; Automation Engineer specializing in cross-border financial architectures, automated forex routing, and developer payout infrastructure.
             </p>
             <div className="pt-1 flex flex-wrap gap-3 justify-center sm:justify-start text-xs text-slate-500 dark:text-slate-400 font-mono">
-              <a
-                href="https://www.smartratecalcs.com/about"
-                target="_blank"
-                rel="noreferrer"
+              <Link
+                href="/about"
                 className="hover:text-emerald-600 dark:hover:text-emerald-400 underline font-semibold"
               >
                 Portfolio &rarr;
-              </a>
+              </Link>
               <a
                 href="https://github.com/mnaveedkhtri-ui"
                 target="_blank"

@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Amazon FBA & Seller Fee Calculator (2026) | FBA vs FBM Profit Calculator',
+  title: 'Amazon FBA & Seller Fee Calculator (2026 Profit)',
   description:
     'Free 2026 Amazon seller fee and FBA profit calculator. Model exact category referral fees (8% to 15%), FBA pick & pack fees, inbound placement costs, storage rates, and net profit margins.',
   alternates: {
@@ -116,6 +116,7 @@ export default function AmazonCalculatorPage() {
     name: 'SmartRateCalcs Amazon FBA & Seller Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web Browser',
+    dateModified: '2026-12-07',
     offers: {
       '@type': 'Offer',
       price: '0.00',

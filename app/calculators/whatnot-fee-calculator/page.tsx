@@ -5,7 +5,7 @@ import WhatnotCalculatorWidget from '@/components/WhatnotCalculatorWidget';
 import { SiteLegalFooter } from '@/components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Whatnot Fee Calculator [2026 Official] 8% Commission & Net Profit Math',
+  title: 'Whatnot Fee Calculator 2026 (8% Fee & Seller Profit)',
   description: 'Free 2026 Whatnot fee calculator. Calculate exact seller payouts under the official 8.0% commission, 2.9% + $0.30 payment processing, tips math, and live stream profit margins.',
   keywords: [
     'whatnot fee calculator',
@@ -35,6 +35,7 @@ export default function WhatnotFeeCalculatorPage() {
     name: 'Whatnot Fee and Profit Calculator (2026)',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: 'https://www.smartratecalcs.com/calculators/whatnot-fee-calculator',
     offers: {
       '@type': 'Offer',

@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Mercari Fee Calculator [2026 Official] 10% Seller Fee + Buyer Protection Math',
+  title: 'Mercari Fee Calculator 2026 (10% Fee & Seller Net)',
   description:
     'Free 2026 Mercari fee calculator. Calculate exact net profits after the flat 10% selling fee on item + buyer shipping, $0 payment processing, 3.6% buyer fee preview, Instant Pay $3 cut, and reverse pricing.',
   alternates: {
@@ -101,6 +101,7 @@ export default function MercariCalculatorPage() {
     name: 'SmartRateCalcs Mercari Fee & Profit Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web Browser',
+    dateModified: '2026-12-07',
     url: pageUrl,
     about: [
       { '@type': 'Thing', sameAs: 'https://www.wikidata.org/wiki/Q20042246' },

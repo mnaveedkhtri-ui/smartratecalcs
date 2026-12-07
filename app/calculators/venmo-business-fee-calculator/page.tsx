@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Venmo Business Fee Calculator [2026 Official] 1.9% + $0.10 & Tap to Pay',
+  title: 'Venmo Business Fee Calculator 2026 (1.9% + $0.10)',
   description:
     'Free 2026 Venmo Business fee calculator. Calculate exact deductions for Venmo Business Profile & Goods and Services (1.9% + $0.10), Tap to Pay (2.29% + $0.10), Online Checkout (3.49% + $0.49), Instant 1.75% transfers, and reverse payment requests.',
   alternates: {
@@ -101,6 +101,7 @@ export default function VenmoBusinessCalculatorPage() {
     name: 'SmartRateCalcs Venmo Business Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web Browser',
+    dateModified: '2026-12-07',
     url: pageUrl,
     about: [
       { '@type': 'Thing', sameAs: 'https://www.wikidata.org/wiki/Q7920046' },

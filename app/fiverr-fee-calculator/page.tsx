@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Fiverr Fee Calculator (2026) | Instant 20% Seller Cut & Reverse Pricing Tool',
+  title: 'Fiverr Fee Calculator 2026 (20% Cut & Net Payout)',
   description:
     'Free 2026 Fiverr fee calculator. Calculate exact deductions on Fiverr 20% seller cuts, tip deductions, buyer service fees (5.5%), Payoneer/bank withdrawal fees, and reverse gig pricing.',
   alternates: {
@@ -91,6 +91,7 @@ export default function FiverrCalculatorPage() {
     name: 'SmartRateCalcs Fiverr Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

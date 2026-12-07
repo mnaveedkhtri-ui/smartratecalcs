@@ -6,7 +6,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Remitly Pakistan Rate Today (2026) | USD to PKR Fee & Exchange Rate Calculator',
+  title: 'Remitly Pakistan Rate Today (2026 USD/GBP to PKR)',
   description:
     'Check live Remitly Pakistan exchange rates today (USD to PKR). Calculate exact PKR received in bank accounts, JazzCash, or Easypaisa with zero-fee thresholds and Economy vs Express comparison.',
   alternates: {
@@ -77,6 +77,7 @@ export default function RemitlyPakistanRatePage() {
     name: 'SmartRateCalcs Remitly Pakistan Rate Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

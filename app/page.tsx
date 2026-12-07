@@ -204,6 +204,42 @@ const FLAGSHIP_DIRECTORY_ENTRIES = [
     description: 'Calculate Venmo Business Profile (1.9% + $0.10), Tap to Pay (2.29% + $0.10), Online Checkout (3.49% + $0.49), and Instant Transfer 1.75% fees.',
     primaryKeyword: 'venmo business fee calculator',
   },
+  {
+    slug: 'airtasker-fee-calculator',
+    title: 'Airtasker Fee Calculator Australia 2026 (Bronze to Platinum)',
+    category: 'freelance' as const,
+    sourceCurrency: 'AUD',
+    targetCurrency: 'AUD',
+    description: 'Calculate Airtasker service fees (20% Bronze down to 12.5% Platinum), 10% AU GST, and reverse-bid quotes.',
+    primaryKeyword: 'airtasker fee calculator',
+  },
+  {
+    slug: 'abn-gst-super-calculator',
+    title: 'Australia ABN Tax, 10% GST & 12% Super Calculator (2026–27)',
+    category: 'freelance' as const,
+    sourceCurrency: 'AUD',
+    targetCurrency: 'AUD',
+    description: 'Calculate FY 2025-26 & 2026-27 ATO sole trader tax brackets, 2% Medicare levy, 10% GST BAS, and 12% Super.',
+    primaryKeyword: 'abn tax gst calculator australia',
+  },
+  {
+    slug: 'vinted-uk-fee-calculator',
+    title: 'Vinted UK vs eBay UK Seller Profit Calculator (2026 GBP)',
+    category: 'ecommerce' as const,
+    sourceCurrency: 'GBP',
+    targetCurrency: 'GBP',
+    description: 'Calculate Vinted UK £0 seller fee payouts, £0.70 + 5% buyer protection fees, and eBay UK private seller net.',
+    primaryKeyword: 'vinted uk fee calculator',
+  },
+  {
+    slug: 'ir35-umbrella-calculator',
+    title: 'Inside IR35 Umbrella Daily Rate Calculator UK (2026–27)',
+    category: 'freelance' as const,
+    sourceCurrency: 'GBP',
+    targetCurrency: 'GBP',
+    description: 'Calculate UK Inside IR35 net take-home pay under 15% Employer NI above £5,000, 3% pension, and PAYE.',
+    primaryKeyword: 'inside ir35 umbrella calculator',
+  },
 ];
 
 const EXCLUDED_DUPLICATE_SLUGS = new Set([
@@ -221,6 +257,14 @@ const EXCLUDED_DUPLICATE_SLUGS = new Set([
   'upwork-service-fee-payout-calculator',
   'wise-to-bdo-bank-php-calculator',
   'payoneer-to-gcash-philippines-calculator',
+  'wise-to-nayapay-pkr-calculator',
+  'swift-wire-to-meezan-bank-fee-calculator',
+  'payoneer-to-hbl-pakistan-fee-calculator',
+  'payoneer-to-ubl-pakistan-fee-calculator',
+  'payoneer-to-bank-alfalah-fee-calculator',
+  'payoneer-to-easypaisa-fee-calculator',
+  'fiverr-to-payoneer-to-jazzcash-calculator',
+  'wise-to-hdfc-bank-fee-calculator',
 ]);
 
 const ROOT_CANONICAL_SLUGS = new Set([

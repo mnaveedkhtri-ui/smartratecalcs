@@ -4,7 +4,7 @@ import { BLOG_POSTS } from '../data/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.smartratecalcs.com';
-  const coreUpdateDate = new Date('2026-11-25T00:00:00Z');
+  const coreUpdateDate = new Date('2026-12-07T00:00:00Z');
   const legalUpdateDate = new Date('2026-11-01T00:00:00Z');
 
   // Core static pages
@@ -89,6 +89,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/calculators/venmo-business-fee-calculator`,
+      lastModified: coreUpdateDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/calculators/airtasker-fee-calculator`,
+      lastModified: coreUpdateDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/calculators/abn-gst-super-calculator`,
+      lastModified: coreUpdateDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/calculators/vinted-uk-fee-calculator`,
+      lastModified: coreUpdateDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/calculators/ir35-umbrella-calculator`,
       lastModified: coreUpdateDate,
       changeFrequency: 'weekly',
       priority: 0.95,
@@ -201,6 +225,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'upwork-service-fee-payout-calculator',
     'wise-to-bdo-bank-php-calculator',
     'payoneer-to-gcash-philippines-calculator',
+    'wise-to-nayapay-pkr-calculator',
+    'swift-wire-to-meezan-bank-fee-calculator',
+    'payoneer-to-hbl-pakistan-fee-calculator',
+    'payoneer-to-ubl-pakistan-fee-calculator',
+    'payoneer-to-bank-alfalah-fee-calculator',
+    'payoneer-to-easypaisa-fee-calculator',
+    'fiverr-to-payoneer-to-jazzcash-calculator',
+    'wise-to-hdfc-bank-fee-calculator',
   ]);
 
   // Dynamic Programmatic SEO Calculator Pages

@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Freelance Hourly Rate Calculator (2026) | Target Pricing & Retainer Tool',
+  title: 'Freelance Hourly Rate Calculator (2026 Tax & Margin)',
   description:
     'Free 2026 freelance hourly rate calculator. Accurately calculate your required hourly rate, day rate, and monthly retainers based on desired take-home salary, non-billable hours, software overhead, and taxes.',
   alternates: {
@@ -91,6 +91,7 @@ export default function FreelanceRateCalculatorPage() {
     name: 'SmartRateCalcs Freelance Hourly Rate Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

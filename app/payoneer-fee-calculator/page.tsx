@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Payoneer USD Withdrawal Fee & Currency Conversion Calculator (2026)',
+  title: 'Payoneer Fee Calculator 2026 (USD Withdrawal & FX)',
   description:
     'Free 2026 Payoneer USD withdrawal fee calculator. Calculate exact deductions on Payoneer receiving fees (credit card 3%, ACH 1%), local bank 2% currency conversion FX spreads, ATM fees ($3.15), and net payouts.',
   alternates: {
@@ -99,6 +99,7 @@ export default function PayoneerCalculatorPage() {
     name: 'SmartRateCalcs Payoneer Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

@@ -4,7 +4,7 @@ import ResearchBenchmarkClient from '../../../components/ResearchBenchmarkClient
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: '2026 Marketplace Fee & Freelance Payout Benchmark Index | SmartRateCalcs Research',
+  title: '2026 Marketplace Fee & Freelance Payout Index',
   description:
     'Open CC BY 4.0 dataset and JSON API comparing 2026 seller commissions, payment gateway surcharges, FX spreads, and reverse pricing equations across 18 platforms.',
   alternates: {

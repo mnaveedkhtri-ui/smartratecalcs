@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Upwork to JazzCash & SadaPay Fee Calculator (2026) | Real PKR Net Payout',
+  title: 'Upwork to JazzCash & SadaPay Fee Calculator (2026)',
   description:
     'Calculate exact PKR received when withdrawing from Upwork to JazzCash, SadaPay, Nayapay, or Pakistani banks. Compare Upwork Direct ($0.99 fee) vs Payoneer (2% spread) vs Wise with live conversion rates.',
   alternates: {
@@ -90,6 +90,7 @@ export default function UpworkToJazzCashPage() {
     '@type': 'SoftwareApplication',
     name: 'Upwork to JazzCash & SadaPay Calculator',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     applicationCategory: 'FinanceApplication',
     offers: {
       '@type': 'Offer',

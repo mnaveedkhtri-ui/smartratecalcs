@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'eBay Fee & Profit Calculator (2026) | US & UK Seller Fee Calculator',
+  title: 'eBay Fee & Profit Calculator 2026 (US & UK Seller)',
   description:
     'Free 2026 eBay fee and profit calculator. Model exact Managed Payments final value fees (13.25% + $0.30), UK zero-fee rules, category tiers, store discounts, and reverse break-even listing price.',
   alternates: {
@@ -116,6 +116,7 @@ export default function EbayCalculatorPage() {
     name: 'SmartRateCalcs eBay Fee and Profit Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web Browser',
+    dateModified: '2026-12-07',
     offers: {
       '@type': 'Offer',
       price: '0.00',

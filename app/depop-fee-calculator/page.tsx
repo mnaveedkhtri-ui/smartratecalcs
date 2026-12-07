@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Depop Fee Calculator 2026 [0% Seller Fee & Take-Home Profit Math]',
+  title: 'Depop Fee Calculator 2026 (0% Fee & Seller Profit)',
   description:
     'Free 2026 Depop fee calculator. Calculate exact seller payouts under Depop 0% selling fee policy, 3.3% + $0.45 US payment processing, optional 8% boosting cuts, and net profit margins.',
   alternates: {
@@ -116,6 +116,7 @@ export default function DepopCalculatorPage() {
     name: 'Depop Fee & Profit Calculator [2026 Engine]',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All, Web, iOS, Android',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',

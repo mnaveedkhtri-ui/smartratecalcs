@@ -5,7 +5,7 @@ import ThemeToggle from '../../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'Poshmark Fee & Profit Calculator (2026) | Seller Earnings & Reverse Solver',
+  title: 'Poshmark Fee Calculator 2026 (Earnings & Reverse)',
   description:
     'Free 2026 Poshmark fee calculator. Calculate exact seller earnings, $2.95 sub-$15 threshold, 20% commission, Offer to Likers shipping discounts, bundle margins, and reverse target pricing.',
   alternates: {
@@ -116,6 +116,7 @@ export default function PoshmarkCalculatorPage() {
     name: 'SmartRateCalcs Poshmark Fee & Profit Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web Browser',
+    dateModified: '2026-12-07',
     offers: {
       '@type': 'Offer',
       price: '0',

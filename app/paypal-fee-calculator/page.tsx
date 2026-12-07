@@ -5,7 +5,7 @@ import ThemeToggle from '../../components/ThemeToggle';
 import { SiteLegalFooter } from '../../components/SiteLegalFooter';
 
 export const metadata: Metadata = {
-  title: 'PayPal Fee Calculator [2026 Official] Free Goods & Services + Invoice Math',
+  title: 'PayPal Fee Calculator 2026 (Goods & Services + Invoice)',
   description: 'Free 2026 PayPal fee calculator. Calculate exact 2.99% + $0.49 Goods and Services cuts, 1.75% instant debit card transfers, international surcharges, and reverse invoice totals.',
   alternates: {
     canonical: 'https://www.smartratecalcs.com/paypal-fee-calculator',
@@ -90,6 +90,7 @@ export default function PayPalCalculatorPage() {
     name: 'SmartRateCalcs PayPal Fee Calculator',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
+    dateModified: '2026-12-07',
     url: pageUrl,
     offers: {
       '@type': 'Offer',
