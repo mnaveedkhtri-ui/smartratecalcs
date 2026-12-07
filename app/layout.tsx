@@ -64,9 +64,6 @@ export const metadata: Metadata = {
     images: ['https://www.smartratecalcs.com/og-image.png'],
     creator: '@naveed_engineer',
   },
-  alternates: {
-    canonical: 'https://www.smartratecalcs.com',
-  },
   verification: {
     google: 'FzC73kAndsqrqsza438VtUdn49KmQZfgQm61v9-ukls',
     other: {
