@@ -415,29 +415,28 @@ export default function HomeClient() {
     <div className="min-h-screen bg-[#f8fafc] dark:bg-[#070d17] text-slate-800 dark:text-slate-100 transition-colors duration-200">
       {/* Header */}
       <header className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200 dark:border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
-          <button onClick={() => navigateTo('home')} className="flex items-center gap-2.5 sm:gap-3.5 text-left group">
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-900 dark:bg-emerald-600 text-white flex items-center justify-center font-bold text-base sm:text-lg shadow-sm group-hover:scale-105 transition-transform">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4 xl:gap-6">
+          <button onClick={() => navigateTo('home')} className="flex items-center gap-2.5 sm:gap-3 text-left group shrink-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-900 dark:bg-emerald-600 text-white flex items-center justify-center font-bold text-base sm:text-lg shadow-sm group-hover:scale-105 transition-transform shrink-0">
               <i className="fa-solid fa-calculator text-emerald-400 dark:text-white"></i>
             </div>
-            <div>
-              <div className="font-heading font-extrabold text-[17px] sm:text-[19px] tracking-tight text-slate-900 dark:text-white flex items-center gap-1.5 sm:gap-2">
-                SmartRate<span className="text-emerald-600 dark:text-emerald-400">Calcs</span>
-                <span className="text-[9px] sm:text-[10px] uppercase font-mono font-bold px-1.5 sm:px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                  v3.0 PRO
+            <div className="shrink-0">
+              <div className="font-heading font-extrabold text-[17px] sm:text-[18px] tracking-tight text-slate-900 dark:text-white flex items-center gap-1.5 whitespace-nowrap">
+                <span>SmartRate<span className="text-emerald-600 dark:text-emerald-400">Calcs</span></span>
+                <span className="text-[9px] uppercase font-mono font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 whitespace-nowrap shrink-0">
+                  v3.0
                 </span>
               </div>
-              <p className="hidden sm:block text-[11px] text-slate-500 dark:text-slate-400 font-medium">Independent Financial &amp; Payout Intelligence</p>
+              <p className="hidden sm:block text-[10.5px] text-slate-500 dark:text-slate-400 font-medium whitespace-nowrap">Global Payout &amp; Tax Intelligence</p>
             </div>
           </button>
 
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-7 text-[13.5px] xl:text-[14px] font-semibold text-slate-600 dark:text-slate-300">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-[13px] font-semibold text-slate-600 dark:text-slate-300">
             <button onClick={() => navigateTo('home')} className={`hover:text-slate-900 dark:hover:text-white transition-colors py-2 whitespace-nowrap ${currentPage === 'home' ? 'text-emerald-600 dark:text-emerald-400 font-bold' : ''}`}>
               Calculators
             </button>
-            <Link href="/research/2026-marketplace-fee-index" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-2 whitespace-nowrap flex items-center gap-1.5">
-              <span>2026 Index</span>
-              <span className="px-1.5 py-0.2 rounded bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-[9px] font-mono font-bold">DATA</span>
+            <Link href="/research/2026-marketplace-fee-index" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-2 whitespace-nowrap">
+              2026 Index
             </Link>
             <button onClick={() => navigateTo('matrix')} className={`hover:text-slate-900 dark:hover:text-white transition-colors py-2 whitespace-nowrap ${currentPage === 'matrix' ? 'text-emerald-600 dark:text-emerald-400 font-bold' : ''}`}>
               Fee Matrix
@@ -453,14 +452,14 @@ export default function HomeClient() {
             </button>
             <Link href="/blog" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-bold text-slate-800 dark:text-slate-200 transition-colors py-2 flex items-center gap-1.5 whitespace-nowrap">
               <span>Guides</span>
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
             </Link>
           </nav>
 
-          <div className="flex items-center gap-2 sm:gap-3">
-            <div className="hidden xl:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono whitespace-nowrap">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span className="font-bold text-slate-900 dark:text-white">USD/PKR:</span>
+          <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+            <div className="hidden xl:flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-mono whitespace-nowrap">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
+              <span className="font-bold text-slate-900 dark:text-white">USD/PKR</span>
               <span className="text-emerald-600 dark:text-emerald-400 font-bold">278.40</span>
             </div>
 
@@ -563,7 +562,7 @@ export default function HomeClient() {
                 <i className="fa-solid fa-magnifying-glass absolute left-4 text-slate-400 text-xs" aria-hidden="true"></i>
                 <input
                   type="text"
-                  aria-label="Quick search across all 82 financial calculators"
+                  aria-label={`Quick search across all ${ALL_DIRECTORY_CALCULATORS.length} financial calculators`}
                   placeholder={`Search ${ALL_DIRECTORY_CALCULATORS.length} calculators: Vinted UK, Airtasker AU, ABN Super, IR35, Wise, Payoneer...`}
                   value={calcSearch}
                   onChange={(e) => setCalcSearch(e.target.value)}
