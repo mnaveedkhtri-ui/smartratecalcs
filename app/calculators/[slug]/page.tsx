@@ -2,7 +2,10 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
-import { PROGRAMMATIC_CALCULATORS } from '../../../data/programmatic-calculators';
+import {
+  CONSOLIDATED_PROGRAMMATIC_SLUGS,
+  PROGRAMMATIC_CALCULATORS,
+} from '../../../data/programmatic-calculators';
 import ProgrammaticCalculatorWidget from '../../../components/ProgrammaticCalculatorWidget';
 import ThemeToggle from '../../../components/ThemeToggle';
 
@@ -12,41 +15,16 @@ interface Props {
   };
 }
 
-const EXCLUDED_SLUGS = new Set([
-  'tiktok-shop-seller-fee-calculator',
-  'upwork-to-jazzcash-payout-calculator',
-  'ebay-seller-fee-and-profit-calculator',
-  'amazon-fba-profit-margin-calculator',
-  'etsy-seller-fee-and-profit-calculator',
-  'poshmark-seller-fee-calculator',
-  'cash-app-business-fee-calculator',
-  'venmo-business-fee-calculator',
-  'fiverr-commission-fee-calculator',
-  'paypal-goods-and-services-fee-calculator',
-  'remitly-to-pakistan-fee-calculator',
-  'upwork-service-fee-payout-calculator',
-  'wise-to-bdo-bank-php-calculator',
-  'payoneer-to-gcash-philippines-calculator',
-  'wise-to-nayapay-pkr-calculator',
-  'swift-wire-to-meezan-bank-fee-calculator',
-  'payoneer-to-hbl-pakistan-fee-calculator',
-  'payoneer-to-ubl-pakistan-fee-calculator',
-  'payoneer-to-bank-alfalah-fee-calculator',
-  'payoneer-to-easypaisa-fee-calculator',
-  'fiverr-to-payoneer-to-jazzcash-calculator',
-  'wise-to-hdfc-bank-fee-calculator',
-]);
-
 export async function generateStaticParams() {
   return PROGRAMMATIC_CALCULATORS
-    .filter((calc) => !EXCLUDED_SLUGS.has(calc.slug))
+    .filter((calc) => !CONSOLIDATED_PROGRAMMATIC_SLUGS.has(calc.slug))
     .map((calc) => ({
       slug: calc.slug,
     }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  if (EXCLUDED_SLUGS.has(params.slug)) return {};
+  if (CONSOLIDATED_PROGRAMMATIC_SLUGS.has(params.slug)) return {};
   const calc = PROGRAMMATIC_CALCULATORS.find((c) => c.slug === params.slug);
   if (!calc) return {};
 
@@ -84,7 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default function CalculatorPage({ params }: Props) {
-  if (EXCLUDED_SLUGS.has(params.slug)) notFound();
+  if (CONSOLIDATED_PROGRAMMATIC_SLUGS.has(params.slug)) notFound();
   const calc = PROGRAMMATIC_CALCULATORS.find((c) => c.slug === params.slug);
   if (!calc) notFound();
 
@@ -263,7 +241,7 @@ export default function CalculatorPage({ params }: Props) {
   const relatedCalculators = PROGRAMMATIC_CALCULATORS.filter(
     (c) =>
       c.slug !== calc.slug &&
-      !EXCLUDED_SLUGS.has(c.slug) &&
+      !CONSOLIDATED_PROGRAMMATIC_SLUGS.has(c.slug) &&
       (c.targetCurrency === calc.targetCurrency || c.category === calc.category)
   ).slice(0, 6);
 

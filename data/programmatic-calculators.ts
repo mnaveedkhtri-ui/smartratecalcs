@@ -29,6 +29,75 @@ export interface ProgrammaticCalculator {
   faqs: { q: string; a: string }[];
 }
 
+/**
+ * Single source of truth for retired/consolidated programmatic slugs.
+ * Every slug listed here has a matching permanent 308/301 redirect in next.config.mjs
+ * pointing directly to its canonical flagship or regional corridor hub.
+ */
+export const CONSOLIDATED_PROGRAMMATIC_SLUGS = new Set<string>([
+  // Flagship & previously consolidated redirects
+  'tiktok-shop-seller-fee-calculator',
+  'upwork-to-jazzcash-payout-calculator',
+  'ebay-seller-fee-and-profit-calculator',
+  'amazon-fba-profit-margin-calculator',
+  'etsy-seller-fee-and-profit-calculator',
+  'poshmark-seller-fee-calculator',
+  'cash-app-business-fee-calculator',
+  'venmo-business-fee-calculator',
+  'fiverr-commission-fee-calculator',
+  'paypal-goods-and-services-fee-calculator',
+  'remitly-to-pakistan-fee-calculator',
+  'upwork-service-fee-payout-calculator',
+  'wise-to-bdo-bank-php-calculator',
+  'payoneer-to-gcash-philippines-calculator',
+  'wise-to-nayapay-pkr-calculator',
+  'swift-wire-to-meezan-bank-fee-calculator',
+  'payoneer-to-hbl-pakistan-fee-calculator',
+  'payoneer-to-ubl-pakistan-fee-calculator',
+  'payoneer-to-bank-alfalah-fee-calculator',
+  'payoneer-to-easypaisa-fee-calculator',
+  'fiverr-to-payoneer-to-jazzcash-calculator',
+  'wise-to-hdfc-bank-fee-calculator',
+
+  // Dec 8, 2026 cleanup: redundant micro-bank, crypto, and hourly-rate clones
+  'sadabiz-vs-payoneer-fee-calculator',
+  'elevate-pay-usd-to-pkr-calculator',
+  'elevate-pay-vs-wise-usd-payout-calculator',
+  'western-union-to-pakistan-fee-calculator',
+  'fiverr-to-easypaisa-payout-calculator',
+  'skrill-to-pkr-jazzcash-fee-calculator',
+  'binance-p2p-usdt-to-pkr-spread-calculator',
+  'crypto-usdt-to-inr-tds-tax-calculator',
+  'skydo-vs-wise-india-fee-calculator',
+  'upwork-to-indian-bank-fee-calculator',
+  'stripe-inr-export-fee-calculator',
+  'payoneer-vs-wise-for-indian-freelancers',
+  'payoneer-to-bkash-fee-calculator',
+  'upwork-to-bangladesh-bank-fee-calculator',
+  'tap-tap-send-bangladesh-fee-calculator',
+  'upwork-to-gcash-payout-calculator',
+  'wise-to-bdo-philippines-calculator',
+  'geegpay-vs-grey-finance-fee-calculator',
+  'upwork-to-nigeria-domiciliary-account-calculator',
+  'wise-to-mpesa-kenya-calculator',
+  'freelance-hourly-rate-calculator-pakistan',
+  'freelance-hourly-rate-calculator-india',
+  'virtual-assistant-hourly-rate-calculator-philippines',
+  'toptal-freelancer-rate-calculator',
+  'toptal-to-bank-wire-fee-calculator',
+  'contra-vs-upwork-fee-calculator',
+  'fiverr-early-payout-fee-calculator',
+  'fiverr-to-wise-payout-calculator',
+  'upwork-to-revolut-fee-calculator',
+  'remote-com-contractor-fee-calculator',
+  'stripe-ach-vs-credit-card-fee-calculator',
+  'shopify-payments-vs-stripe-fee-calculator',
+  'stripe-atlas-us-llc-tax-calculator',
+  'zelle-vs-venmo-business-fee-calculator',
+  'california-1099-quarterly-tax-calculator',
+  'texas-vs-california-1099-take-home-calculator',
+]);
+
 export const PROGRAMMATIC_CALCULATORS: ProgrammaticCalculator[] = [
   {
     "slug": "wise-vs-payoneer-fee-calculator",

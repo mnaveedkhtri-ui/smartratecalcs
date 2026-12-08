@@ -1,10 +1,13 @@
 import { MetadataRoute } from 'next';
-import { PROGRAMMATIC_CALCULATORS } from '../data/programmatic-calculators';
+import {
+  CONSOLIDATED_PROGRAMMATIC_SLUGS,
+  PROGRAMMATIC_CALCULATORS,
+} from '../data/programmatic-calculators';
 import { BLOG_POSTS } from '../data/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.smartratecalcs.com';
-  const coreUpdateDate = new Date('2026-12-07T00:00:00Z');
+  const coreUpdateDate = new Date('2026-12-08T00:00:00Z');
   const legalUpdateDate = new Date('2026-11-01T00:00:00Z');
 
   // Core static pages
@@ -209,35 +212,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Filter out duplicate programmatic slugs that are canonicalized to dedicated flagship calculators
-  const REWRITTEN_OR_FLAGSHIP_DUPLICATES = new Set([
-    'upwork-to-jazzcash-payout-calculator',
-    'ebay-seller-fee-and-profit-calculator',
-    'amazon-fba-profit-margin-calculator',
-    'etsy-seller-fee-and-profit-calculator',
-    'poshmark-seller-fee-calculator',
-    'cash-app-business-fee-calculator',
-    'tiktok-shop-seller-fee-calculator',
-    'venmo-business-fee-calculator',
-    'fiverr-commission-fee-calculator',
-    'paypal-goods-and-services-fee-calculator',
-    'remitly-to-pakistan-fee-calculator',
-    'upwork-service-fee-payout-calculator',
-    'wise-to-bdo-bank-php-calculator',
-    'payoneer-to-gcash-philippines-calculator',
-    'wise-to-nayapay-pkr-calculator',
-    'swift-wire-to-meezan-bank-fee-calculator',
-    'payoneer-to-hbl-pakistan-fee-calculator',
-    'payoneer-to-ubl-pakistan-fee-calculator',
-    'payoneer-to-bank-alfalah-fee-calculator',
-    'payoneer-to-easypaisa-fee-calculator',
-    'fiverr-to-payoneer-to-jazzcash-calculator',
-    'wise-to-hdfc-bank-fee-calculator',
-  ]);
-
-  // Dynamic Programmatic SEO Calculator Pages
+  // Dynamic Programmatic SEO Calculator Pages (canonical hubs only; retired clones redirect 308)
   const dynamicCalculatorPages: MetadataRoute.Sitemap = PROGRAMMATIC_CALCULATORS
-    .filter((calc) => !REWRITTEN_OR_FLAGSHIP_DUPLICATES.has(calc.slug))
+    .filter((calc) => !CONSOLIDATED_PROGRAMMATIC_SLUGS.has(calc.slug))
     .map((calc) => ({
       url: `${baseUrl}/calculators/${calc.slug}`,
       lastModified: coreUpdateDate,
