@@ -98,6 +98,8 @@ const nextConfig = {
       { source: '/calculators/texas-vs-california-1099-take-home-calculator', destination: '/1099-tax-calculator', permanent: true },
 
       // 4. Existing permanent redirects
+      { source: '/vinted-buyer-protection-fee-calculator', destination: '/calculators/vinted-uk-fee-calculator', permanent: true },
+      { source: '/vinted-uk-fee-calculator', destination: '/calculators/vinted-uk-fee-calculator', permanent: true },
       { source: '/tiktok-shop-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },
       { source: '/calculators/tiktok-shop-seller-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },
       { source: '/tiktok-shop-seller-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },

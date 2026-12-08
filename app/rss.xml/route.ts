@@ -59,6 +59,7 @@ function matchBlogPng(slug: string): string {
 
 function matchCalculatorPng(slug: string): string {
   const rules: [RegExp, string][] = [
+    [/vinted/i, '/blog/vinted-buyer-protection-fee-calculator-uk-fees-hmrc-tax-guide.png'],
     [/reverb/i, '/blog/reverb-seller-fees-2026-complete-gear-profit-margin-guide.png'],
     [/mercari/i, '/blog/mercari-seller-fees-2026-flat-10-percent-buyer-fee-margin-guide.png'],
     [/venmo/i, '/blog/venmo-business-profile-fees-2026-tap-to-pay-goods-services-guide.png'],
@@ -90,9 +91,16 @@ function matchCalculatorPng(slug: string): string {
 }
 
 export async function GET() {
-  const anchorTime = new Date('2026-11-27T12:00:00Z').getTime();
+  const anchorTime = new Date('2026-12-08T12:00:00Z').getTime();
 
   const flagshipItems: { title: string; url: string; desc: string; category: string; imgRel: string }[] = [
+    {
+      title: 'Vinted Buyer Protection Fee Calculator (2026 UK): £0 Seller Fee & HMRC Tax',
+      url: `${BASE_URL}/calculators/vinted-uk-fee-calculator`,
+      desc: 'Calculate exact Vinted UK Buyer Protection fees (£0.70 + 5% & 3%-8% tiers), multi-item bundle savings, reverse psychological listing prices, and £0 seller net payouts. #vinteduk #resellinguk #hmrc #smartratecalcs',
+      category: 'UK Reseller Marketplace',
+      imgRel: '/blog/vinted-buyer-protection-fee-calculator-uk-fees-hmrc-tax-guide.png',
+    },
     {
       title: '2026 Marketplace & Freelance Fee Benchmark Index (Open Dataset + JSON API)',
       url: `${BASE_URL}/research/2026-marketplace-fee-index`,

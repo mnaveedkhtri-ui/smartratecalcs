@@ -47,12 +47,12 @@ const FLAGSHIP_DIRECTORY_ENTRIES = [
   },
   {
     slug: 'vinted-uk-fee-calculator',
-    title: 'Vinted UK vs eBay UK Seller Profit Calculator (2026 GBP)',
+    title: 'Vinted Buyer Protection Fee Calculator (2026 UK)',
     category: 'ecommerce' as const,
     sourceCurrency: 'GBP',
     targetCurrency: 'GBP',
-    description: 'Calculate Vinted UK £0 seller fee payouts, £0.70 + 5% buyer protection fees, and eBay UK private seller net.',
-    primaryKeyword: 'vinted uk fee calculator',
+    description: 'Calculate exact Vinted UK £0.70 + 5% (and 3%–8% tier) buyer protection fees, bundle discounts, reverse pricing, and £0 seller take-home.',
+    primaryKeyword: 'vinted buyer protection fee calculator',
   },
   {
     slug: 'ir35-umbrella-calculator',
