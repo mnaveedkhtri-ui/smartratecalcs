@@ -7,16 +7,24 @@ import { SiteLegalFooter } from '../../../components/SiteLegalFooter';
 const PAGE_URL = 'https://www.smartratecalcs.com/calculators/ir35-umbrella-calculator';
 
 export const metadata: Metadata = {
-  title: 'Inside IR35 Umbrella Calculator UK (2026–27 15% Emp NI)',
+  title: 'Inside vs Outside IR35 Calculator UK (2026–27 15% Emp NI)',
   description:
-    'Calculate exact UK Inside IR35 umbrella net take-home pay for 2026-27. Models 15% Employer NI above £5,000, 3% pension, 8%/2% Employee NI, and UK PAYE bands.',
+    'Calculate exact UK Inside vs Outside IR35 take-home pay for 2026-27. Models 15% Employer NI above £5,000, 3% pension, 8%/2% Employee NI, and UK PAYE bands.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Inside IR35 & Umbrella Company Daily Rate Calculator UK (2026–27)',
+    title: 'Inside vs Outside IR35 & Umbrella Calculator UK (2026–27)',
     description:
       'See real take-home pay per day and per year after the 15% Employer NI rate and £5,000 secondary threshold.',
     url: PAGE_URL,
     type: 'website',
+    images: [
+      {
+        url: 'https://www.smartratecalcs.com/blog/inside-vs-outside-ir35-calculator-uk-take-home-pay-guide.png',
+        width: 1200,
+        height: 675,
+        alt: 'Inside vs Outside IR35 2026/27 UK Calculator Chart',
+      },
+    ],
   },
 };
 
@@ -57,7 +65,7 @@ export default function Ir35UmbrellaCalculatorPage() {
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'All',
     datePublished: '2026-12-07',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-08',
     url: PAGE_URL,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' },
   };
@@ -114,6 +122,26 @@ export default function Ir35UmbrellaCalculatorPage() {
           </div>
 
           <Ir35UmbrellaCalculatorWidget />
+
+          <section className="p-6 rounded-3xl bg-slate-900 text-white border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+            <div className="space-y-1">
+              <div className="text-[11px] font-mono uppercase tracking-wider text-emerald-400 font-bold">
+                Complete 2026/27 Side-by-Side Breakdown
+              </div>
+              <h2 className="text-lg font-extrabold text-white">
+                Compare Inside vs Outside IR35 Take-Home Pay (£350 to £800/Day)
+              </h2>
+              <p className="text-xs text-slate-300 leading-relaxed max-w-xl">
+                Read our full 2026/27 guide comparing 15% Employer NI umbrella deductions against Limited Company 19%–25% Corporation Tax, 10.75%/35.75% Dividend Tax, and SIPP strategy.
+              </p>
+            </div>
+            <Link
+              href="/blog/inside-vs-outside-ir35-calculator-uk-take-home-pay-guide"
+              className="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition shadow-sm"
+            >
+              Read Inside vs Outside Guide &rarr;
+            </Link>
+          </section>
 
           <section className="space-y-4">
             <h2 className="text-xl font-bold text-slate-900 dark:text-white">Frequently Asked Questions</h2>

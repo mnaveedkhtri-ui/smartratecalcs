@@ -100,6 +100,7 @@ const nextConfig = {
       // 4. Existing permanent redirects
       { source: '/vinted-buyer-protection-fee-calculator', destination: '/calculators/vinted-uk-fee-calculator', permanent: true },
       { source: '/vinted-uk-fee-calculator', destination: '/calculators/vinted-uk-fee-calculator', permanent: true },
+      { source: '/inside-vs-outside-ir35-calculator', destination: '/calculators/ir35-umbrella-calculator', permanent: true },
       { source: '/tiktok-shop-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },
       { source: '/calculators/tiktok-shop-seller-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },
       { source: '/tiktok-shop-seller-fee-calculator', destination: '/calculators/tiktok-shop-fee-calculator', permanent: true },

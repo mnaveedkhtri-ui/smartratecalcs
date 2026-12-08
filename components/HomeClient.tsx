@@ -56,12 +56,12 @@ const FLAGSHIP_DIRECTORY_ENTRIES = [
   },
   {
     slug: 'ir35-umbrella-calculator',
-    title: 'Inside IR35 Umbrella Daily Rate Calculator UK (2026–27)',
+    title: 'Inside vs Outside IR35 Calculator UK (2026–27)',
     category: 'freelance' as const,
     sourceCurrency: 'GBP',
     targetCurrency: 'GBP',
-    description: 'Calculate UK Inside IR35 net take-home pay under 15% Employer NI above £5,000, 3% pension, and PAYE.',
-    primaryKeyword: 'inside ir35 umbrella calculator',
+    description: 'Compare Inside vs Outside IR35 net take-home pay under 15% Employer NI above £5,000, 3% pension, 10.75%/35.75% dividends, and PAYE.',
+    primaryKeyword: 'inside vs outside ir35 calculator',
   },
   {
     slug: 'remitly-pakistan-rate',

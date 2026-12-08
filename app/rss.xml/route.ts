@@ -60,6 +60,7 @@ function matchBlogPng(slug: string): string {
 function matchCalculatorPng(slug: string): string {
   const rules: [RegExp, string][] = [
     [/vinted/i, '/blog/vinted-buyer-protection-fee-calculator-uk-fees-hmrc-tax-guide.png'],
+    [/ir35|umbrella/i, '/blog/inside-vs-outside-ir35-calculator-uk-take-home-pay-guide.png'],
     [/reverb/i, '/blog/reverb-seller-fees-2026-complete-gear-profit-margin-guide.png'],
     [/mercari/i, '/blog/mercari-seller-fees-2026-flat-10-percent-buyer-fee-margin-guide.png'],
     [/venmo/i, '/blog/venmo-business-profile-fees-2026-tap-to-pay-goods-services-guide.png'],
@@ -100,6 +101,13 @@ export async function GET() {
       desc: 'Calculate exact Vinted UK Buyer Protection fees (£0.70 + 5% & 3%-8% tiers), multi-item bundle savings, reverse psychological listing prices, and £0 seller net payouts. #vinteduk #resellinguk #hmrc #smartratecalcs',
       category: 'UK Reseller Marketplace',
       imgRel: '/blog/vinted-buyer-protection-fee-calculator-uk-fees-hmrc-tax-guide.png',
+    },
+    {
+      title: 'Inside vs Outside IR35 Calculator UK (2026/27): 15% Employer NI & Net Pay',
+      url: `${BASE_URL}/calculators/ir35-umbrella-calculator`,
+      desc: 'Model exact UK contractor take-home pay under 15% Employer NI above £5,000, 3% pension, 8%/2% Employee NI, and Outside IR35 10.75%/35.75% dividend rates. #ir35 #ukcontractors #fintech #smartratecalcs',
+      category: 'UK Contractor Taxes',
+      imgRel: '/blog/inside-vs-outside-ir35-calculator-uk-take-home-pay-guide.png',
     },
     {
       title: '2026 Marketplace & Freelance Fee Benchmark Index (Open Dataset + JSON API)',
