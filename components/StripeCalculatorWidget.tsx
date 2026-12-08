@@ -107,47 +107,49 @@ export default function StripeCalculatorWidget({ isStandalone = false }: { isSta
   return (
     <div className="bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-md transition-colors duration-200">
       {/* Top Banner / Mode Switcher */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pb-6 border-b border-slate-100 dark:border-slate-800">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 flex items-center justify-center text-indigo-600 dark:text-indigo-400 font-bold text-xl">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100 dark:border-slate-800">
+        <div className="flex items-start sm:items-center gap-3 min-w-0">
+          <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 flex items-center justify-center text-indigo-600 dark:text-indigo-400 font-bold text-xl shrink-0">
             <i className="fa-brands fa-stripe"></i>
           </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h2 className="font-heading font-extrabold text-slate-900 dark:text-white text-lg sm:text-xl">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="font-heading font-extrabold text-slate-900 dark:text-white text-base sm:text-xl leading-snug">
                 Stripe Fee &amp; Net Payout Calculator (2026)
               </h2>
-              <span className="px-2 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950/80 text-indigo-800 dark:text-indigo-300 text-[10px] font-bold font-mono">
+              <span className="px-2 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950/80 text-indigo-800 dark:text-indigo-300 text-[10px] font-bold font-mono whitespace-nowrap shrink-0">
                 Official Pricing
               </span>
             </div>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
+            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
               Calculate exact credit card processing fees, international surcharges, and reverse payouts.
             </p>
           </div>
         </div>
 
         {/* Mode Selector Toggle */}
-        <div className="flex p-1 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold">
+        <div className="grid grid-cols-2 lg:inline-flex gap-1 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 text-[11px] sm:text-xs font-bold shrink-0 w-full lg:w-auto">
           <button
+            type="button"
             onClick={() => setCalcMode('forward')}
-            className={`flex-1 sm:flex-none px-3.5 py-1.5 rounded-lg transition-all ${
+            className={`px-2.5 sm:px-3.5 py-2 rounded-lg transition-all whitespace-nowrap text-center ${
               calcMode === 'forward'
                 ? 'bg-white dark:bg-slate-950 text-slate-900 dark:text-white shadow-sm'
                 : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
             }`}
           >
-            I am receiving payment
+            Receive Payment
           </button>
           <button
+            type="button"
             onClick={() => setCalcMode('reverse')}
-            className={`flex-1 sm:flex-none px-3.5 py-1.5 rounded-lg transition-all ${
+            className={`px-2.5 sm:px-3.5 py-2 rounded-lg transition-all whitespace-nowrap text-center ${
               calcMode === 'reverse'
                 ? 'bg-white dark:bg-slate-950 text-slate-900 dark:text-white shadow-sm'
                 : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
             }`}
           >
-            I want to receive $X
+            Want to Receive $X
           </button>
         </div>
       </div>
@@ -237,10 +239,10 @@ export default function StripeCalculatorWidget({ isStandalone = false }: { isSta
                     onChange={() => setRateType(key)}
                     className="mt-1 accent-indigo-600"
                   />
-                  <div className="flex-1">
-                    <div className="flex items-center justify-between">
+                  <div className="flex-1 min-w-0">
+                    <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
                       <span className="text-xs font-bold text-slate-900 dark:text-white">{item.name}</span>
-                      <span className="text-xs font-mono font-bold text-indigo-700 dark:text-indigo-400">
+                      <span className="text-xs font-mono font-bold text-indigo-700 dark:text-indigo-400 whitespace-nowrap shrink-0">
                         {item.percent}% + {currSym}{item.fixed.toFixed(2)}
                       </span>
                     </div>
@@ -255,11 +257,11 @@ export default function StripeCalculatorWidget({ isStandalone = false }: { isSta
         {/* Right Column: Live Breakdown */}
         <div className="md:col-span-6 flex flex-col justify-between">
           <div className="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 border border-slate-800 shadow-xl space-y-4">
-            <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                 {calcMode === 'forward' ? 'Net Payout Sent to Bank' : 'Required Customer Charge'}
               </span>
-              <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
+              <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 whitespace-nowrap shrink-0">
                 {calcMode === 'forward' ? 'Take-Home' : 'Bill This Amount'}
               </span>
             </div>

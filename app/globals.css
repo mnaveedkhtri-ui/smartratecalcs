@@ -12,12 +12,31 @@
   --foreground: #f8fafc;
 }
 
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 body {
   color: var(--foreground);
   background-color: var(--background);
   font-family: 'Plus Jakarta Sans', sans-serif;
-  overflow-x: hidden;
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Mobile-friendly editorial table sizing & clean scrollbar */
+@media (max-width: 639px) {
+  .blog-article table th,
+  .blog-article table td {
+    padding: 0.6rem 0.65rem;
+    font-size: 0.72rem;
+    line-height: 1.35;
+  }
+}
+
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
 }
 
 .dark body {

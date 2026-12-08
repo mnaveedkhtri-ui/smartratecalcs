@@ -161,28 +161,28 @@ export default function VintedUkCalculatorPage() {
 
       <div className="min-h-screen bg-[#f8fafc] dark:bg-[#070d17] text-slate-800 dark:text-slate-100">
         <header className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40">
-          <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2 font-bold text-lg text-slate-900 dark:text-white">
-              <span className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-sm">
+          <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2 sm:gap-4">
+            <Link href="/" className="flex items-center gap-2 font-bold text-base sm:text-lg text-slate-900 dark:text-white shrink-0 whitespace-nowrap">
+              <span className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-sm shrink-0">
                 <i className="fa-solid fa-calculator"></i>
               </span>
-              SmartRate<span className="text-emerald-600 dark:text-emerald-400">Calcs</span>
+              <span>SmartRate<span className="text-emerald-600 dark:text-emerald-400">Calcs</span></span>
             </Link>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
               <ThemeToggle />
-              <Link href="/" className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
-                &larr; All Calculators
+              <Link href="/" className="text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 whitespace-nowrap shrink-0">
+                &larr; <span className="hidden sm:inline">All </span>Calculators
               </Link>
             </div>
           </div>
         </header>
 
-        <main className="max-w-4xl mx-auto px-4 pt-10 pb-16 space-y-10">
+        <main className="max-w-4xl mx-auto px-4 pt-8 sm:pt-10 pb-16 space-y-10">
           <div>
-            <nav className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 font-mono">
-              <Link href="/" className="hover:text-emerald-600">Home</Link>
+            <nav className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 dark:text-slate-400 mb-4 font-mono">
+              <Link href="/" className="hover:text-emerald-600 whitespace-nowrap">Home</Link>
               <span>/</span>
-              <span>UK Reseller Tools</span>
+              <span className="whitespace-nowrap">UK Reseller Tools</span>
               <span>/</span>
               <span className="text-slate-800 dark:text-slate-200 font-bold">Vinted Buyer Protection Fee Calculator</span>
             </nav>
@@ -233,23 +233,28 @@ export default function VintedUkCalculatorPage() {
 
           {/* Complete Empirical Lookup Table */}
           <section className="space-y-4">
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              2026 Vinted UK Buyer Protection Fee Chart (£5 to £500)
-            </h2>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+                2026 Vinted UK Buyer Protection Fee Chart (£5 to £500)
+              </h2>
+              <span className="sm:hidden text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                &larr; Swipe table &rarr;
+              </span>
+            </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               Use this benchmark matrix to compare the standard <strong>£0.70 + 5%</strong> Buyer Protection charge, dynamic UK pricing bounds, and how much more you keep versus Depop UK (2.9% + £0.30 processing).
             </p>
             <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
-              <table className="w-full text-left text-xs sm:text-sm">
+              <table className="w-full text-left text-[11px] sm:text-sm">
                 <thead className="bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 font-mono text-slate-700 dark:text-slate-300">
                   <tr>
-                    <th className="p-3">Item Price</th>
-                    <th className="p-3">Buyer Fee (£0.70+5%)</th>
-                    <th className="p-3">Eff. %</th>
-                    <th className="p-3">Dynamic UK Range</th>
-                    <th className="p-3">Buyer Pays (Ex-Ship)</th>
-                    <th className="p-3">Vinted Seller</th>
-                    <th className="p-3">Depop UK Net</th>
+                    <th className="p-2.5 sm:p-3">Item Price</th>
+                    <th className="p-2.5 sm:p-3">Buyer Fee (£0.70+5%)</th>
+                    <th className="p-2.5 sm:p-3">Eff. %</th>
+                    <th className="p-2.5 sm:p-3">Dynamic UK Range</th>
+                    <th className="p-2.5 sm:p-3">Buyer Pays (Ex-Ship)</th>
+                    <th className="p-2.5 sm:p-3">Vinted Seller</th>
+                    <th className="p-2.5 sm:p-3">Depop UK Net</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-medium text-slate-600 dark:text-slate-300">

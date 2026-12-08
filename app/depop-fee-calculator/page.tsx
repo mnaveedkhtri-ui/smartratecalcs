@@ -186,34 +186,34 @@ export default function DepopCalculatorPage() {
       <div className="min-h-screen bg-[#f8fafc] dark:bg-[#070d17] text-slate-800 dark:text-slate-100 transition-colors duration-200">
         {/* Header */}
         <header className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 sticky top-0 z-40">
-          <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2 font-bold text-lg text-slate-900 dark:text-white">
-              <span className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-sm">
+          <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2 sm:gap-4">
+            <Link href="/" className="flex items-center gap-2 font-bold text-base sm:text-lg text-slate-900 dark:text-white shrink-0 whitespace-nowrap">
+              <span className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-sm shrink-0">
                 <i className="fa-solid fa-calculator"></i>
               </span>
-              SmartRate<span className="text-emerald-600 dark:text-emerald-400">Calcs</span>
+              <span>SmartRate<span className="text-emerald-600 dark:text-emerald-400">Calcs</span></span>
             </Link>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
               <ThemeToggle />
               <Link
                 href="/"
-                className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors"
+                className="text-xs font-semibold px-2.5 sm:px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors whitespace-nowrap shrink-0"
               >
-                &larr; All Calculators
+                &larr; <span className="hidden sm:inline">All </span>Calculators
               </Link>
             </div>
           </div>
         </header>
 
         {/* Hero Banner */}
-        <main className="max-w-4xl mx-auto px-4 pt-10 pb-16">
+        <main className="max-w-4xl mx-auto px-4 pt-8 sm:pt-10 pb-16">
           {/* Breadcrumb Trail */}
-          <nav className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-6 font-mono">
-            <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+          <nav className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 dark:text-slate-400 mb-6 font-mono">
+            <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">
               Home
             </Link>
             <span>/</span>
-            <Link href="/#calculators" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+            <Link href="/#calculators" className="hover:text-emerald-600 dark:hover:text-emerald-400 whitespace-nowrap">
               Calculators
             </Link>
             <span>/</span>

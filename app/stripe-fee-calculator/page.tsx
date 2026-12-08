@@ -118,33 +118,33 @@ export default function StripeCalculatorPage() {
 
       <div className="min-h-screen bg-[#f8fafc] dark:bg-[#070d17] text-slate-800 dark:text-slate-100 transition-colors duration-200">
         {/* Navigation Breadcrumb */}
-        <div className="border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 sticky top-0 z-40">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+        <header className="border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md sticky top-0 z-40">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
+            <div className="flex items-center gap-1.5 sm:gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 min-w-0">
+              <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors shrink-0">
                 Home
               </Link>
-              <span>/</span>
-              <span className="text-slate-800 dark:text-slate-200 font-bold">Stripe Fee Calculator</span>
+              <span className="shrink-0">/</span>
+              <span className="text-slate-800 dark:text-slate-200 font-bold truncate">Stripe Fee Calculator</span>
             </div>
-            <div className="flex items-center gap-2 sm:gap-3">
+            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
               <ThemeToggle />
               <Link
                 href="/upwork-fee-calculator"
-                className="hidden sm:flex text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 transition-all"
+                className="hidden sm:flex text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 transition-all whitespace-nowrap"
               >
                 <span>Upwork Fee</span>
               </Link>
               <Link
                 href="/paypal-fee-calculator"
-                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800/60 transition-all"
+                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800/60 transition-all whitespace-nowrap shrink-0"
               >
                 <span>Compare PayPal</span>
                 <i className="fa-solid fa-arrow-right text-[10px]"></i>
               </Link>
             </div>
           </div>
-        </div>
+        </header>
 
         {/* Hero Section */}
         <section className="pt-10 pb-6 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">

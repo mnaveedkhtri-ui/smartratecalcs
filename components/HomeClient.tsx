@@ -541,7 +541,7 @@ export default function HomeClient() {
                 <input
                   type="text"
                   aria-label={`Quick search across all ${ALL_DIRECTORY_CALCULATORS.length} financial calculators`}
-                  placeholder={`Search ${ALL_DIRECTORY_CALCULATORS.length} calculators: Vinted UK, Airtasker AU, ABN Super, IR35, Wise, Payoneer...`}
+                  placeholder={`Search ${ALL_DIRECTORY_CALCULATORS.length} tools: Vinted, IR35, Wise...`}
                   value={calcSearch}
                   onChange={(e) => setCalcSearch(e.target.value)}
                   onKeyDown={(e) => {
@@ -549,14 +549,14 @@ export default function HomeClient() {
                       document.getElementById('calculators')?.scrollIntoView({ behavior: 'smooth' });
                     }
                   }}
-                  className="w-full pl-10 pr-28 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500 shadow-sm"
+                  className="w-full pl-9 sm:pl-10 pr-24 sm:pr-28 py-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500 shadow-sm"
                 />
                 <button
                   type="button"
                   onClick={() => document.getElementById('calculators')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="absolute right-2 px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors"
+                  className="absolute right-2 px-3 sm:px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors whitespace-nowrap"
                 >
-                  Find Tool &darr;
+                  Find <span className="hidden sm:inline">Tool </span>&darr;
                 </button>
               </div>
               {calcSearch.trim() !== '' && (
@@ -797,7 +797,7 @@ export default function HomeClient() {
                       aria-label="Select destination receiving country"
                       value={country}
                       onChange={(e) => setCountry(e.target.value)}
-                      className="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:border-emerald-500 cursor-pointer"
+                      className="w-full px-3.5 sm:px-4 py-3 sm:py-3.5 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:border-emerald-500 cursor-pointer truncate"
                     >
                       <option value="PKR">🇵🇰 Pakistan (PKR &bull; Raast / IBAN)</option>
                       <option value="INR">🇮🇳 India (INR &bull; UPI / NEFT)</option>
@@ -832,9 +832,9 @@ export default function HomeClient() {
                             : 'border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/60 hover:border-slate-300 dark:hover:border-slate-700'
                         }`}
                       >
-                        <div className="text-xs font-bold text-slate-900 dark:text-white flex items-center justify-between">
-                          {p.name}
-                          <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${platform === p.id ? 'bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300' : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300'}`}>{p.cut}</span>
+                        <div className="text-xs font-bold text-slate-900 dark:text-white flex flex-wrap items-center justify-between gap-1.5">
+                          <span>{p.name}</span>
+                          <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded whitespace-nowrap shrink-0 ${platform === p.id ? 'bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300' : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300'}`}>{p.cut}</span>
                         </div>
                         <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">{p.sub}</div>
                       </button>
@@ -854,19 +854,19 @@ export default function HomeClient() {
                   </div>
 
                   {/* Wise Card */}
-                  <div className="p-6 rounded-3xl bg-emerald-50/60 dark:bg-emerald-950/30 border-2 border-emerald-500 relative overflow-hidden">
-                    <div className="absolute top-0 right-0 bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider px-3.5 py-1 rounded-bl-xl shadow-sm flex items-center gap-1.5">
+                  <div className="p-5 pt-8 sm:p-6 rounded-3xl bg-emerald-50/60 dark:bg-emerald-950/30 border-2 border-emerald-500 relative overflow-hidden">
+                    <div className="absolute top-0 right-0 bg-emerald-600 text-white text-[9px] sm:text-[10px] font-bold uppercase tracking-wider px-2.5 sm:px-3.5 py-1 rounded-bl-xl shadow-sm flex items-center gap-1.5 whitespace-nowrap">
                       <i className="fa-solid fa-crown text-[9px]"></i> Maximum Value Retention
                     </div>
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                      <div className="flex items-center gap-3.5">
-                        <div className="w-12 h-12 rounded-2xl bg-emerald-600 text-white font-extrabold flex items-center justify-center text-xl shadow-sm">
+                      <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+                        <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-emerald-600 text-white font-extrabold flex items-center justify-center text-lg sm:text-xl shadow-sm">
                           W
                         </div>
-                        <div>
-                          <div className="flex items-center gap-2">
-                            <h3 className="font-heading font-extrabold text-base text-slate-900 dark:text-white">Wise (TransferWise)</h3>
-                            <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-full">Recommended</span>
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                            <h3 className="font-heading font-extrabold text-sm sm:text-base text-slate-900 dark:text-white">Wise (TransferWise)</h3>
+                            <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-full whitespace-nowrap shrink-0">Recommended</span>
                           </div>
                           <p className="text-xs text-slate-500 dark:text-slate-400">Zero currency markup &bull; 0.45% transparent transfer fee</p>
                         </div>
@@ -900,10 +900,10 @@ export default function HomeClient() {
                   </div>
 
                   {/* Payoneer Card */}
-                  <div className="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div className="p-5 sm:p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                      <div className="flex items-center gap-3.5">
-                        <div className="w-12 h-12 rounded-2xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 font-extrabold flex items-center justify-center text-xl border border-orange-200 dark:border-orange-800/50">
+                      <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+                        <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-orange-100 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 font-extrabold flex items-center justify-center text-lg sm:text-xl border border-orange-200 dark:border-orange-800/50">
                           P
                         </div>
                         <div>
@@ -941,10 +941,10 @@ export default function HomeClient() {
                   </div>
 
                   {/* Bank Wire Card */}
-                  <div className="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div className="p-5 sm:p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                      <div className="flex items-center gap-3.5">
-                        <div className="w-12 h-12 rounded-2xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-extrabold flex items-center justify-center text-xl border border-blue-200 dark:border-blue-800/50">
+                      <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+                        <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 font-extrabold flex items-center justify-center text-lg sm:text-xl border border-blue-200 dark:border-blue-800/50">
                           <i className="fa-solid fa-building-columns"></i>
                         </div>
                         <div>
@@ -967,12 +967,12 @@ export default function HomeClient() {
                   </div>
 
                   {/* Verdict Banner */}
-                  <div className="p-4 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-700 dark:text-slate-300 flex items-center justify-between">
-                    <span className="flex items-center gap-2">
-                      <i className="fa-solid fa-lightbulb text-amber-500 text-sm"></i>
+                  <div className="p-4 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-700 dark:text-slate-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+                    <span className="flex items-start sm:items-center gap-2">
+                      <i className="fa-solid fa-lightbulb text-amber-500 text-sm shrink-0 mt-0.5 sm:mt-0"></i>
                       <span>Financial Verdict: By using <strong className="text-slate-900 dark:text-white">Wise</strong> instead of Payoneer on this invoice, you keep:</span>
                     </span>
-                    <span className="font-extrabold font-mono text-emerald-600 dark:text-emerald-400 text-sm">+{prefix}{payDiff.toLocaleString()} in pocket</span>
+                    <span className="font-extrabold font-mono text-emerald-600 dark:text-emerald-400 text-sm whitespace-nowrap shrink-0">+{prefix}{payDiff.toLocaleString()} in pocket</span>
                   </div>
                 </div>
               </div>

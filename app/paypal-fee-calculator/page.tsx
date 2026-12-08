@@ -117,33 +117,33 @@ export default function PayPalCalculatorPage() {
 
       <div className="min-h-screen bg-[#f8fafc] dark:bg-[#070d17] text-slate-800 dark:text-slate-100 transition-colors duration-200">
         {/* Navigation Breadcrumb */}
-        <div className="border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 sticky top-0 z-40">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+        <header className="border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md sticky top-0 z-40">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
+            <div className="flex items-center gap-1.5 sm:gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 min-w-0">
+              <Link href="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors shrink-0">
                 Home
               </Link>
-              <span>/</span>
-              <span className="text-slate-800 dark:text-slate-200 font-bold">PayPal Fee Calculator</span>
+              <span className="shrink-0">/</span>
+              <span className="text-slate-800 dark:text-slate-200 font-bold truncate">PayPal Fee Calculator</span>
             </div>
-            <div className="flex items-center gap-2 sm:gap-3">
+            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
               <ThemeToggle />
               <Link
                 href="/upwork-fee-calculator"
-                className="hidden sm:flex text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 transition-all"
+                className="hidden sm:flex text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 transition-all whitespace-nowrap"
               >
                 <span>Upwork Fee</span>
               </Link>
               <Link
                 href="/stripe-fee-calculator"
-                className="text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 transition-all"
+                className="text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 transition-all whitespace-nowrap shrink-0"
               >
                 <span>Compare Stripe</span>
                 <i className="fa-solid fa-arrow-right text-[10px]"></i>
               </Link>
             </div>
           </div>
-        </div>
+        </header>
 
         {/* Hero Section */}
         <section className="pt-10 pb-6 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center">
@@ -192,41 +192,46 @@ export default function PayPalCalculatorPage() {
           <div className="bg-white dark:bg-slate-900/90 rounded-2xl sm:rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm space-y-8">
             {/* Rates Table */}
             <div>
-              <h2 className="font-heading font-bold text-xl text-slate-900 dark:text-white mb-4">
-                2026 PayPal Merchant Fee Breakdown Table
-              </h2>
-              <div className="overflow-x-auto">
-                <table className="w-full text-left text-xs border-collapse">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <h2 className="font-heading font-bold text-xl text-slate-900 dark:text-white">
+                  2026 PayPal Merchant Fee Breakdown Table
+                </h2>
+                <span className="sm:hidden text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                  &larr; Swipe table &rarr;
+                </span>
+              </div>
+              <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+                <table className="w-full text-left text-[11px] sm:text-xs border-collapse">
                   <thead>
                     <tr className="border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 uppercase font-mono">
-                      <th className="py-3 px-4">Transaction Type</th>
-                      <th className="py-3 px-4">Percentage Fee</th>
-                      <th className="py-3 px-4">Fixed Fee</th>
-                      <th className="py-3 px-4">Fee on $100</th>
-                      <th className="py-3 px-4">Net Take-Home</th>
+                      <th className="py-2.5 px-2.5 sm:py-3 sm:px-4">Transaction Type</th>
+                      <th className="py-2.5 px-2.5 sm:py-3 sm:px-4">Fee %</th>
+                      <th className="py-2.5 px-2.5 sm:py-3 sm:px-4">Fixed</th>
+                      <th className="py-2.5 px-2.5 sm:py-3 sm:px-4">Fee on $100</th>
+                      <th className="py-2.5 px-2.5 sm:py-3 sm:px-4">Net Take-Home</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-mono">
                     <tr className="hover:bg-slate-50/50 dark:hover:bg-slate-800/40">
-                      <td className="py-3 px-4 font-bold text-slate-900 dark:text-white">US Domestic Goods &amp; Services</td>
-                      <td className="py-3 px-4 text-blue-600 dark:text-blue-400 font-semibold">2.99%</td>
-                      <td className="py-3 px-4 text-slate-600 dark:text-slate-400">$0.49</td>
-                      <td className="py-3 px-4 text-rose-600 dark:text-rose-400">-$3.48</td>
-                      <td className="py-3 px-4 text-emerald-600 dark:text-emerald-400 font-bold">$96.52</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 font-bold text-slate-900 dark:text-white">US Domestic Goods &amp; Services</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-blue-600 dark:text-blue-400 font-semibold">2.99%</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-slate-600 dark:text-slate-400">$0.49</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-rose-600 dark:text-rose-400">-$3.48</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-emerald-600 dark:text-emerald-400 font-bold">$96.52</td>
                     </tr>
                     <tr className="hover:bg-slate-50/50 dark:hover:bg-slate-800/40">
-                      <td className="py-3 px-4 font-bold text-slate-900 dark:text-white">International Cross-Border</td>
-                      <td className="py-3 px-4 text-blue-600 dark:text-blue-400 font-semibold">4.49%</td>
-                      <td className="py-3 px-4 text-slate-600 dark:text-slate-400">$0.49</td>
-                      <td className="py-3 px-4 text-rose-600 dark:text-rose-400">-$4.98</td>
-                      <td className="py-3 px-4 text-emerald-600 dark:text-emerald-400 font-bold">$95.02</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 font-bold text-slate-900 dark:text-white">International Cross-Border</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-blue-600 dark:text-blue-400 font-semibold">4.49%</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-slate-600 dark:text-slate-400">$0.49</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-rose-600 dark:text-rose-400">-$4.98</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-emerald-600 dark:text-emerald-400 font-bold">$95.02</td>
                     </tr>
                     <tr className="hover:bg-slate-50/50 dark:hover:bg-slate-800/40">
-                      <td className="py-3 px-4 font-bold text-slate-900 dark:text-white">Donations / 501(c)(3) Non-Profit</td>
-                      <td className="py-3 px-4 text-blue-600 dark:text-blue-400 font-semibold">1.99%</td>
-                      <td className="py-3 px-4 text-slate-600 dark:text-slate-400">$0.49</td>
-                      <td className="py-3 px-4 text-rose-600 dark:text-rose-400">-$2.48</td>
-                      <td className="py-3 px-4 text-emerald-600 dark:text-emerald-400 font-bold">$97.52</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 font-bold text-slate-900 dark:text-white">Donations / 501(c)(3) Non-Profit</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-blue-600 dark:text-blue-400 font-semibold">1.99%</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-slate-600 dark:text-slate-400">$0.49</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-rose-600 dark:text-rose-400">-$2.48</td>
+                      <td className="py-2.5 px-2.5 sm:py-3 sm:px-4 text-emerald-600 dark:text-emerald-400 font-bold">$97.52</td>
                     </tr>
                     <tr className="hover:bg-slate-50/50 dark:hover:bg-slate-800/40">
                       <td className="py-3 px-4 font-bold text-slate-900 dark:text-white">QR Code / In-Person (&gt; $10)</td>
