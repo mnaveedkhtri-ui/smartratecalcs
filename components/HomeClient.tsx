@@ -541,7 +541,7 @@ export default function HomeClient() {
                 <input
                   type="text"
                   aria-label={`Quick search across all ${ALL_DIRECTORY_CALCULATORS.length} financial calculators`}
-                  placeholder={`Search ${ALL_DIRECTORY_CALCULATORS.length} tools: Vinted, IR35, Wise...`}
+                  placeholder={`Search ${ALL_DIRECTORY_CALCULATORS.length} tools: Vinted, IR35...`}
                   value={calcSearch}
                   onChange={(e) => setCalcSearch(e.target.value)}
                   onKeyDown={(e) => {
