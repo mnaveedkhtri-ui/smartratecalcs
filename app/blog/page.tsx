@@ -22,6 +22,10 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndexPage() {
+  const sortedPosts = [...BLOG_POSTS].sort(
+    (a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime()
+  );
+
   return (
     <div className="min-h-screen bg-[#f8fafc] dark:bg-[#070d17] text-slate-800 dark:text-slate-100 transition-colors duration-200">
       {/* Header */}
@@ -62,7 +66,7 @@ export default function BlogIndexPage() {
         </div>
 
         {/* Client-Side Interactive Directory (Search & Categories) */}
-        <BlogDirectoryClient posts={BLOG_POSTS} />
+        <BlogDirectoryClient posts={sortedPosts} />
 
         {/* Author Bio Box */}
         <div className="p-8 rounded-3xl bg-slate-900 text-white shadow-xl flex flex-col sm:flex-row items-center gap-6">

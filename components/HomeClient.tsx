@@ -470,10 +470,10 @@ export default function HomeClient() {
                   AU: ABN GST + Super
                 </Link>
                 <Link href="/calculators/vinted-uk-fee-calculator" className="px-3 py-2 rounded-xl font-bold text-xs text-slate-800 dark:text-slate-100 bg-sky-50/70 dark:bg-sky-950/40 border border-sky-200/70 dark:border-sky-800/50">
-                  UK: Vinted vs eBay
+                  UK: Vinted Buyer Fee
                 </Link>
                 <Link href="/calculators/ir35-umbrella-calculator" className="px-3 py-2 rounded-xl font-bold text-xs text-slate-800 dark:text-slate-100 bg-sky-50/70 dark:bg-sky-950/40 border border-sky-200/70 dark:border-sky-800/50">
-                  UK: Inside IR35
+                  UK: Inside vs Outside IR35
                 </Link>
               </div>
             </div>
@@ -603,15 +603,15 @@ export default function HomeClient() {
               </Link>
               <Link href="/calculators/vinted-uk-fee-calculator" className="p-2.5 rounded-xl bg-white dark:bg-slate-800/80 border border-sky-300 dark:border-sky-700/70 hover:border-sky-500 hover:shadow-sm transition-all group">
                 <div className="text-[11px] font-bold text-slate-800 dark:text-slate-100 group-hover:text-sky-600 dark:group-hover:text-sky-400 flex items-center gap-1.5">
-                  <span className="px-1 rounded bg-sky-600 text-white font-mono text-[8px]">UK</span> Vinted UK
+                  <span className="px-1 rounded bg-sky-600 text-white font-mono text-[8px]">UK</span> Vinted Buyer Fee
                 </div>
                 <div className="text-[9px] text-slate-400 font-mono mt-0.5">£0 Seller &bull; £0.70+5%</div>
               </Link>
               <Link href="/calculators/ir35-umbrella-calculator" className="p-2.5 rounded-xl bg-white dark:bg-slate-800/80 border border-sky-300 dark:border-sky-700/70 hover:border-sky-500 hover:shadow-sm transition-all group">
                 <div className="text-[11px] font-bold text-slate-800 dark:text-slate-100 group-hover:text-sky-600 dark:group-hover:text-sky-400 flex items-center gap-1.5">
-                  <span className="px-1 rounded bg-sky-600 text-white font-mono text-[8px]">UK</span> Inside IR35
+                  <span className="px-1 rounded bg-sky-600 text-white font-mono text-[8px]">UK</span> Inside vs Out IR35
                 </div>
-                <div className="text-[9px] text-slate-400 font-mono mt-0.5">15% Emp NI &bull; PAYE</div>
+                <div className="text-[9px] text-slate-400 font-mono mt-0.5">15% Emp NI &bull; Dividends</div>
               </Link>
               <Link href="/calculators/cash-app-fee-calculator" className="p-2.5 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:shadow-sm transition-all group">
                 <div className="text-[11px] font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 flex items-center gap-1.5">
@@ -1547,10 +1547,10 @@ export default function HomeClient() {
       </section>
 
       {/* Mega Footer */}
-      <footer className="bg-white dark:bg-[#070d17] border-t border-slate-200 dark:border-slate-800/80 pt-16 pb-12 px-4 sm:px-6 lg:px-8">
+      <footer className="bg-white dark:bg-[#070d17] border-t border-slate-200 dark:border-slate-800/80 pt-14 pb-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-100 dark:border-slate-800/80">
-            <div className="lg:col-span-2 space-y-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-slate-100 dark:border-slate-800/80 items-start">
+            <div className="sm:col-span-2 lg:col-span-3 space-y-4">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-slate-900 dark:bg-emerald-600 text-white flex items-center justify-center font-bold text-lg shadow-sm">
                   <i className="fa-solid fa-calculator text-emerald-400 dark:text-white" aria-hidden="true"></i>
@@ -1560,7 +1560,7 @@ export default function HomeClient() {
                 </span>
               </div>
               <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed max-w-sm">
-                The independent mathematical benchmark for global contractors, remote software engineers, and e-commerce founders. Built for radical fee transparency with live interbank exchange modeling.
+                The independent mathematical benchmark for global contractors, UK resellers, and e-commerce founders. Built for radical fee transparency with live interbank modeling.
               </p>
               <div className="flex items-center gap-3 text-slate-400 dark:text-slate-400 text-sm">
                 <a
@@ -1602,55 +1602,62 @@ export default function HomeClient() {
               </div>
             </div>
 
-            <div>
-              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">Flagship Calculators</h3>
+            <div className="lg:col-span-2">
+              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">UK, AU &amp; Resellers</h3>
               <ul className="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
-                <li><Link href="/calculators/cash-app-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors flex items-center gap-1.5"><span className="w-3.5 h-3.5 rounded bg-emerald-500 text-slate-950 flex items-center justify-center font-black text-[9px]">$</span> Cash App Fee Calculator (2026)</Link></li>
-                <li><Link href="/calculators/tiktok-shop-fee-calculator" className="hover:text-rose-600 dark:hover:text-rose-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-brands fa-tiktok text-[#fe2c55] text-xs"></i> TikTok Shop Fee Calculator (2026)</Link></li>
-                <li><Link href="/depop-fee-calculator" className="hover:text-rose-600 dark:hover:text-rose-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-shirt text-rose-500 text-xs"></i> Depop Fee Calculator (0% Rule)</Link></li>
-                <li><Link href="/calculators/poshmark-fee-calculator" className="hover:text-rose-600 dark:hover:text-rose-400 font-semibold transition-colors flex items-center gap-1.5"><span className="w-3.5 h-3.5 rounded bg-rose-600 text-white flex items-center justify-center font-bold text-[9px]">P</span> Poshmark Fee Calculator (2026)</Link></li>
-                <li><Link href="/calculators/amazon-fba-fee-calculator" className="hover:text-amber-600 dark:hover:text-amber-400 font-semibold transition-colors flex items-center gap-1.5"><span className="w-3.5 h-3.5 rounded bg-amber-500 text-white flex items-center justify-center font-bold text-[9px]">a</span> Amazon FBA Fee Calculator (2026)</Link></li>
-                <li><Link href="/calculators/ebay-fee-calculator" className="hover:text-blue-600 dark:hover:text-blue-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-cart-shopping text-blue-500 text-xs"></i> eBay Fee Calculator (2026)</Link></li>
-                <li><Link href="/calculators/etsy-fee-calculator" className="hover:text-orange-600 dark:hover:text-orange-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-brands fa-etsy text-orange-600 text-xs"></i> Etsy Fee Calculator (2026)</Link></li>
-                <li><Link href="/calculators/whatnot-fee-calculator" className="hover:text-amber-600 dark:hover:text-amber-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-video text-amber-500 text-xs"></i> Whatnot Fee Calculator (2026)</Link></li>
-                <li><Link href="/square-fee-calculator" className="hover:text-slate-900 dark:hover:text-white font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-square text-slate-800 dark:text-slate-200 text-xs"></i> Square Fee Calculator (US)</Link></li>
-                <li><Link href="/1099-tax-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-file-invoice-dollar text-emerald-500 text-xs"></i> 1099 Tax Calculator (IRS)</Link></li>
-                <li><Link href="/stripe-fee-calculator" className="hover:text-indigo-600 dark:hover:text-indigo-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-brands fa-stripe text-indigo-500 text-xs"></i> Stripe Fee Calculator</Link></li>
-                <li><Link href="/paypal-fee-calculator" className="hover:text-blue-600 dark:hover:text-blue-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-brands fa-paypal text-blue-500 text-xs"></i> PayPal Fee Calculator</Link></li>
-                <li><Link href="/upwork-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-briefcase text-emerald-500 text-xs"></i> Upwork Fee Calculator</Link></li>
-                <li><Link href="/calculators/upwork-to-jazzcash-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-mobile-screen-button text-emerald-500 text-xs"></i> Upwork to JazzCash &amp; SadaPay</Link></li>
-                <li><Link href="/fiverr-fee-calculator" className="hover:text-[#1dbf73] dark:hover:text-[#1dbf73] font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-tag text-[#1dbf73] text-xs"></i> Fiverr Fee Calculator</Link></li>
-                <li><Link href="/payoneer-fee-calculator" className="hover:text-orange-600 dark:hover:text-orange-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-coins text-orange-500 text-xs"></i> Payoneer Fee Calculator</Link></li>
-                <li><Link href="/freelance-hourly-rate-calculator" className="hover:text-teal-600 dark:hover:text-teal-400 font-semibold transition-colors flex items-center gap-1.5"><i className="fa-solid fa-business-time text-teal-500 text-xs"></i> Freelance Rate Calculator</Link></li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">AU, UK &amp; Global Corridors</h3>
-              <ul className="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
+                <li><Link href="/calculators/vinted-uk-fee-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 font-semibold transition-colors flex items-center gap-1.5"><span className="text-[10px] px-1 py-0.5 rounded bg-sky-50 dark:bg-sky-950 text-sky-600 dark:text-sky-300 font-mono font-bold">UK</span> Vinted Buyer Protection</Link></li>
+                <li><Link href="/calculators/ir35-umbrella-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 font-semibold transition-colors flex items-center gap-1.5"><span className="text-[10px] px-1 py-0.5 rounded bg-sky-50 dark:bg-sky-950 text-sky-600 dark:text-sky-300 font-mono font-bold">UK</span> Inside vs Outside IR35</Link></li>
                 <li><Link href="/calculators/airtasker-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors flex items-center gap-1.5"><span className="text-[10px] px-1 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-300 font-mono font-bold">AU</span> Airtasker Fee Calculator</Link></li>
                 <li><Link href="/calculators/abn-gst-super-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors flex items-center gap-1.5"><span className="text-[10px] px-1 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-300 font-mono font-bold">AU</span> ABN Tax, GST &amp; Super</Link></li>
-                <li><Link href="/calculators/vinted-uk-fee-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 font-semibold transition-colors flex items-center gap-1.5"><span className="text-[10px] px-1 py-0.5 rounded bg-sky-50 dark:bg-sky-950 text-sky-600 dark:text-sky-300 font-mono font-bold">UK</span> Vinted UK vs eBay UK</Link></li>
-                <li><Link href="/calculators/ir35-umbrella-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 font-semibold transition-colors flex items-center gap-1.5"><span className="text-[10px] px-1 py-0.5 rounded bg-sky-50 dark:bg-sky-950 text-sky-600 dark:text-sky-300 font-mono font-bold">UK</span> Inside IR35 Umbrella</Link></li>
-                <li><Link href="/calculators/wise-vs-revolut-fee-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Wise vs Revolut Calculator</Link></li>
-                <li><Link href="/calculators/wise-vs-payoneer-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Wise vs Payoneer Fee Calculator</Link></li>
-                <li><Link href="/remitly-pakistan-rate" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Remitly Pakistan Rate (PKR)</Link></li>
-                <li><Link href="/calculators/wise-to-inr-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">USD to INR (India UPI / NEFT)</Link></li>
-                <li><Link href="/calculators/wise-to-bdt-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">USD to BDT (Bangladesh BEFTN)</Link></li>
+                <li><Link href="/depop-fee-calculator" className="hover:text-rose-600 dark:hover:text-rose-400 font-semibold transition-colors">Depop Fee Calculator (0%)</Link></li>
+                <li><Link href="/calculators/ebay-fee-calculator" className="hover:text-blue-600 dark:hover:text-blue-400 font-semibold transition-colors">eBay Seller Calculator</Link></li>
+                <li><Link href="/calculators/etsy-fee-calculator" className="hover:text-orange-600 dark:hover:text-orange-400 font-semibold transition-colors">Etsy Fee Calculator (2026)</Link></li>
+                <li><Link href="/calculators/amazon-fba-fee-calculator" className="hover:text-amber-600 dark:hover:text-amber-400 font-semibold transition-colors">Amazon FBA Calculator</Link></li>
+                <li><Link href="/calculators/poshmark-fee-calculator" className="hover:text-rose-600 dark:hover:text-rose-400 font-semibold transition-colors">Poshmark &amp; TikTok Shop</Link></li>
               </ul>
             </div>
 
-            <div>
-              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">Research &amp; Trust</h3>
+            <div className="lg:col-span-2">
+              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">Gateways &amp; E-Com</h3>
               <ul className="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
-                <li><Link href="/research/2026-marketplace-fee-index" className="text-emerald-700 dark:text-emerald-400 font-bold hover:underline flex items-center gap-1.5"><i className="fa-solid fa-chart-column text-xs text-emerald-600 dark:text-emerald-400"></i> 2026 Fee Benchmark Index</Link></li>
-                <li><Link href="/blog" className="text-emerald-700 dark:text-emerald-400 font-bold hover:underline flex items-center gap-1.5"><i className="fa-solid fa-book-open text-xs text-emerald-600 dark:text-emerald-400"></i> Payout Guides &amp; Research</Link></li>
+                <li><Link href="/stripe-fee-calculator" className="hover:text-indigo-600 dark:hover:text-indigo-400 font-semibold transition-colors">Stripe Fee Calculator</Link></li>
+                <li><Link href="/paypal-fee-calculator" className="hover:text-blue-600 dark:hover:text-blue-400 font-semibold transition-colors">PayPal Fee Calculator</Link></li>
+                <li><Link href="/square-fee-calculator" className="hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">Square Fee Calculator (US)</Link></li>
+                <li><Link href="/1099-tax-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors">1099 Tax Calculator (IRS)</Link></li>
+                <li><Link href="/calculators/cash-app-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors">Cash App Business Fee</Link></li>
+                <li><Link href="/calculators/venmo-business-fee-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 font-semibold transition-colors">Venmo Business Rates</Link></li>
+                <li><Link href="/calculators/tiktok-shop-fee-calculator" className="hover:text-rose-600 dark:hover:text-rose-400 font-semibold transition-colors">TikTok Shop Fee (2026)</Link></li>
+                <li><Link href="/calculators/reverb-fee-calculator" className="hover:text-orange-600 dark:hover:text-orange-400 font-semibold transition-colors">Reverb &amp; Whatnot Fees</Link></li>
+                <li><Link href="/calculators/mercari-fee-calculator" className="hover:text-indigo-600 dark:hover:text-indigo-400 font-semibold transition-colors">Mercari 10% Calculator</Link></li>
+              </ul>
+            </div>
+
+            <div className="lg:col-span-2">
+              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">Freelance &amp; Global FX</h3>
+              <ul className="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
+                <li><Link href="/upwork-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 font-semibold transition-colors">Upwork Fee Calculator</Link></li>
+                <li><Link href="/fiverr-fee-calculator" className="hover:text-[#1dbf73] font-semibold transition-colors">Fiverr Fee Calculator</Link></li>
+                <li><Link href="/payoneer-fee-calculator" className="hover:text-orange-600 dark:hover:text-orange-400 font-semibold transition-colors">Payoneer Fee Calculator</Link></li>
+                <li><Link href="/freelance-hourly-rate-calculator" className="hover:text-teal-600 dark:hover:text-teal-400 font-semibold transition-colors">Freelance Rate Calculator</Link></li>
+                <li><Link href="/calculators/wise-vs-revolut-fee-calculator" className="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Wise vs Revolut Calculator</Link></li>
+                <li><Link href="/calculators/wise-vs-payoneer-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Wise vs Payoneer Fee</Link></li>
+                <li><Link href="/remitly-pakistan-rate" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Remitly Pakistan Rate (PKR)</Link></li>
+                <li><Link href="/calculators/upwork-to-jazzcash-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Upwork to JazzCash &amp; SadaPay</Link></li>
+                <li><Link href="/calculators/wise-to-inr-fee-calculator" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">USD to INR / BDT Transfers</Link></li>
+              </ul>
+            </div>
+
+            <div className="lg:col-span-3">
+              <h3 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-4">Featured 2026 Guides &amp; Trust</h3>
+              <ul className="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
+                <li><Link href="/blog/vinted-buyer-protection-fee-calculator-uk-fees-hmrc-tax-guide" className="text-sky-600 dark:text-sky-400 font-bold hover:underline flex items-center gap-1.5"><span className="text-[9px] px-1 rounded bg-sky-600 text-white font-mono">NEW</span> Vinted Buyer Protection &amp; HMRC Guide</Link></li>
+                <li><Link href="/blog/inside-vs-outside-ir35-calculator-uk-take-home-pay-guide" className="text-emerald-600 dark:text-emerald-400 font-bold hover:underline flex items-center gap-1.5"><span className="text-[9px] px-1 rounded bg-emerald-600 text-white font-mono">NEW</span> Inside vs Outside IR35 Guide (2026/27)</Link></li>
+                <li><Link href="/research/2026-marketplace-fee-index" className="text-emerald-700 dark:text-emerald-400 font-bold hover:underline flex items-center gap-1.5"><i className="fa-solid fa-chart-column text-xs"></i> 2026 Fee Benchmark Index &amp; API</Link></li>
+                <li><Link href="/blog" className="font-semibold hover:text-emerald-600 dark:hover:text-emerald-400 flex items-center gap-1.5"><i className="fa-solid fa-book-open text-xs"></i> All {BLOG_POSTS.length} Payout &amp; Tax Guides</Link></li>
                 <li><button onClick={() => navigateTo('methodology')} className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Calculation Methodology</button></li>
                 <li><button onClick={() => navigateTo('matrix')} className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Interbank Fee Matrix 2026</button></li>
-                <li><Link href="/privacy" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Privacy Policy</Link></li>
-                <li><Link href="/terms" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Terms of Service</Link></li>
-                <li><Link href="/disclaimer" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Financial Disclaimer</Link></li>
                 <li><Link href="/about" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">About Muhammad Naveed</Link></li>
+                <li><Link href="/privacy" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Privacy Policy &bull; Terms &bull; Disclaimer</Link></li>
                 <li><Link href="/contact" className="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Contact &amp; Bug Bounty</Link></li>
               </ul>
             </div>
