@@ -102,6 +102,11 @@ export default function AboutPage() {
                 </a>
               </li>
               <li>
+                <a href="https://www.linkedin.com/pulse/2026-uk-reseller-contractor-profit-blindspots-why-0-fees-khatri-l9nif/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400 hover:underline font-medium">
+                  LinkedIn Pulse: 2026 UK Reseller &amp; Contractor Profit Blindspots (Vinted Buyer Fee &amp; IR35 Math)
+                </a>
+              </li>
+              <li>
                 <a href="https://peerlist.io/naveedkhtri7" target="_blank" rel="noopener noreferrer" className="text-emerald-600 dark:text-emerald-400 hover:underline font-medium">
                   Peerlist Verified Maker Profile
                 </a>
