@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/calculators/amazon-fba-profit-margin-calculator/",
+      "destination": "/calculators/amazon-fba-fee-calculator",
+      "permanent": true
+    }
+  ]
+}
